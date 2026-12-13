@@ -19,23 +19,11 @@ Other users can then share their recommendations based on their own knowledge an
 ## Team members
 
 - Alexander Suesskind (UI/UX, Frontend)
-    - Matric. number: 933780
-    - E-Mail: s87424@bht-berlin.de
 - Can Pala (UI/UX, Backend)
-    - Matric. number: 938092
-    - E-Mail: s88011@bht-berlin.de
 - Dominik Henning (Maintainer, Frontend, Client/Server interface)
-    - Matric. number: 934954
-    - E-Mail: s88126@bht-berlin.de
 - Maximilian Diek (Maintainer, UML diagrams, Frontend, Client/Server interface)
-    - Matric. number: 928836
-    - E-Mail: s87999@bht-berlin.de
 - Mohammad Hammad (Backend)
-    - Matric. number: 929184
-    - E-Mail: s88475@bht-berlin.de
 - Umut Can Aydin (Backend)
-    - Matric. number: 929104
-    - E-Mail: s87720@bht-berlin.de
 
 ## Tech-Stack
 
